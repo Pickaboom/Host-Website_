@@ -1,0 +1,24 @@
+<!doctype html><html><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Availability</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"></head>
+<body data-page="availability"><div class="app"><aside class="sidebar">
+  <div class="logo"><div class="logoIcon">⚡</div><div>PICKABOOM<small>STAFF MANAGER</small></div></div>
+  <nav class="nav">
+    <a href="dashboard.html" data-page="dashboard">▦ Dashboard</a>
+    <a href="calendar.html" data-page="calendar">▣ Calendar</a>
+    <a href="events.html" data-page="events">⚡ Events</a>
+    <a href="availability.html" data-page="availability" class="active">▣ Availability</a>
+    <a href="announce.html" data-page="announce">▱ Announce</a>
+    <a href="admins.html" data-page="admins" id="adminNav" style="display:none">🛡 Admins</a>
+  </nav>
+  <div class="userBox">
+    <div class="avatar">T</div>
+    <div><b id="userName">Loading</b><small id="userRole">USER</small><small id="userEmail"></small></div>
+  </div>
+</aside><main class="main"><div class="pageGlow"></div>
+<div class="header"><div><h1>My Availability</h1><div class="sub">Click ✓ for available, × for busy, or click the day to clear.</div></div><button class="btn" id="logoutBtn">Logout</button></div>
+<div class="monthNav"><button class="btn" id="prev">‹</button><b id="monthName"></b><button class="btn" id="next">›</button></div>
+<div class="cal" style="max-width:900px;margin:auto"><div class="week"><div>SUN</div><div>MON</div><div>TUE</div><div>WED</div><div>THU</div><div>FRI</div><div>SAT</div></div><div class="days" id="days"></div></div>
+</main></div><script type="module" src="js/availability.js"></script></body></html>

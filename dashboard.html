@@ -1,0 +1,28 @@
+<!doctype html><html><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"></head>
+<body data-page="dashboard"><div class="app"><aside class="sidebar">
+  <div class="logo"><div class="logoIcon">⚡</div><div>PICKABOOM<small>STAFF MANAGER</small></div></div>
+  <nav class="nav">
+    <a href="dashboard.html" data-page="dashboard" class="active">▦ Dashboard</a>
+    <a href="calendar.html" data-page="calendar">▣ Calendar</a>
+    <a href="events.html" data-page="events">⚡ Events</a>
+    <a href="availability.html" data-page="availability">▣ Availability</a>
+    <a href="announce.html" data-page="announce">▱ Announce</a>
+    <a href="admins.html" data-page="admins" id="adminNav" style="display:none">🛡 Admins</a>
+  </nav>
+  <div class="userBox">
+    <div class="avatar">T</div>
+    <div><b id="userName">Loading</b><small id="userRole">USER</small><small id="userEmail"></small></div>
+  </div>
+</aside><main class="main"><div class="pageGlow"></div>
+<div class="header"><div><h1 id="welcome">Welcome back</h1><div class="sub" id="dateLine"></div></div><button class="btn" id="logoutBtn">Logout</button></div>
+<div class="grid3">
+  <div class="card stat"><div class="meta">⚡ ACTIVE EVENTS</div><div class="num" id="activeCount">0</div></div>
+  <div class="card stat yellow"><div class="meta">👥 HOSTS ASSIGNED</div><div class="num" id="hostsCount">0</div></div>
+  <div class="card stat red"><div class="meta">▣ TODAY'S EVENTS</div><div class="num" id="todayCount">0</div></div>
+</div>
+<h2 style="margin-top:28px">Upcoming Events</h2><div class="grid2" id="upcoming"></div>
+</main></div><script type="module" src="js/dashboard.js"></script></body></html>

@@ -1,0 +1,29 @@
+<!doctype html><html><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Announce</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"></head>
+<body data-page="announce"><div class="app"><aside class="sidebar">
+  <div class="logo"><div class="logoIcon">⚡</div><div>PICKABOOM<small>STAFF MANAGER</small></div></div>
+  <nav class="nav">
+    <a href="dashboard.html" data-page="dashboard">▦ Dashboard</a>
+    <a href="calendar.html" data-page="calendar">▣ Calendar</a>
+    <a href="events.html" data-page="events">⚡ Events</a>
+    <a href="availability.html" data-page="availability">▣ Availability</a>
+    <a href="announce.html" data-page="announce" class="active">▱ Announce</a>
+    <a href="admins.html" data-page="admins" id="adminNav" style="display:none">🛡 Admins</a>
+  </nav>
+  <div class="userBox">
+    <div class="avatar">T</div>
+    <div><b id="userName">Loading</b><small id="userRole">USER</small><small id="userEmail"></small></div>
+  </div>
+</aside><main class="main"><div class="pageGlow"></div>
+<div class="header"><div><h1>📣 Announcements</h1><div class="sub">Admins can send Discord webhook announcements.</div></div><button class="btn" id="logoutBtn">Logout</button></div>
+<div class="card" style="max-width:680px;margin:auto">
+  <label>Discord Webhook URL</label><input id="webhook" placeholder="https://discord.com/api/webhooks/...">
+  <label>Event optional</label><select id="eventPick"></select>
+  <label>Custom Message</label><textarea id="msg" placeholder="Write your announcement message..."></textarea>
+  <label>Role ID to Ping optional</label><input id="role" placeholder="123456789012345678">
+  <button class="btn green" style="width:100%;margin-top:16px" id="send">Send Announcement</button>
+</div>
+</main></div><script type="module" src="js/announce.js"></script></body></html>
